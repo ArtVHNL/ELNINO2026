@@ -1,6 +1,6 @@
 {
  "schema_version": "3.0.0",
- "generated_at": "2026-12-01T08:21:14Z",
+ "generated_at": "2026-12-02T00:44:36Z",
  "nino34_monthly": [
   {
    "date": "1950-01-01",
@@ -20781,7 +20781,7 @@
   {
    "season": "ASO",
    "year": 2026,
-   "value": 2.46
+   "value": 2.51
   }
  ],
  "soi_monthly": [
@@ -246273,7 +246273,7 @@
   "oni": {
    "season": "ASO",
    "year": 2026,
-   "value": 2.46
+   "value": 2.51
   },
   "soi": {
    "date": "2026-09-15",
@@ -246578,7 +246578,7 @@
    },
    {
     "start": "2026",
-    "peak": 2.46,
+    "peak": 2.51,
     "peak_season": "ASO",
     "peak_year": 2026,
     "start_month": 5,
@@ -246607,78 +246607,78 @@
  },
  "_pipeline": {
   "version": "3.0.0",
-  "timestamp": "2026-12-01T08:21:14.156082+00:00",
-  "duration_sec": 88.1,
+  "timestamp": "2026-12-02T00:44:36.049954+00:00",
+  "duration_sec": 81.0,
   "status": {
    "cpc_sstoi": {
     "source": "live",
-    "latency_ms": 529,
+    "latency_ms": 194,
     "url": "https://www.cpc.ncep.noaa.gov/data/indices/sstoi.indices"
    },
    "cpc_ersst5": {
     "source": "live",
-    "latency_ms": 456,
+    "latency_ms": 67,
     "url": "https://www.cpc.ncep.noaa.gov/data/indices/ersst5.nino.mth.91-20.ascii"
    },
    "cpc_weekly": {
     "source": "live",
-    "latency_ms": 614,
+    "latency_ms": 217,
     "url": "https://www.cpc.ncep.noaa.gov/data/indices/wksst9120.for"
    },
    "cpc_oni": {
     "source": "live",
-    "latency_ms": 298,
+    "latency_ms": 161,
     "url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt"
    },
    "cpc_soi": {
     "source": "live",
-    "latency_ms": 355,
+    "latency_ms": 55,
     "url": "https://www.cpc.ncep.noaa.gov/data/indices/soi"
    },
    "psl_mei": {
     "source": "live",
-    "latency_ms": 134,
+    "latency_ms": 270,
     "url": "https://psl.noaa.gov/enso/mei/data/meiv2.data"
    },
    "cpc_ensodisc": {
     "source": "live",
-    "latency_ms": 436,
+    "latency_ms": 59,
     "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml"
    },
    "cpc_probabilities": {
     "source": "live",
-    "latency_ms": 347,
+    "latency_ms": 165,
     "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso/roni/probabilities/"
    },
    "nmme_nino34": {
     "source": "live",
-    "latency_ms": 22772,
+    "latency_ms": 2606,
     "url": "https://ftp.cpc.ncep.noaa.gov/NMME/realtime_anom/ENSMEAN/2026110800/"
    },
    "godas": {
     "source": "live",
-    "latency_ms": 60627,
+    "latency_ms": 75050,
     "url": "https://psl.noaa.gov/thredds/dodsC/Datasets/godas/pottmp.2026.nc"
    },
    "olr": {
     "source": "live",
-    "latency_ms": 1532,
+    "latency_ms": 2128,
     "url": "https://psl.noaa.gov/thredds/dodsC/Datasets/cpc_blended_olr-1deg/olr.cbo-1deg.day.anom.nc"
    },
    "plume": {
     "source": "synthetic",
-    "latency_ms": 19,
+    "latency_ms": 6,
     "url": "https://iri.columbia.edu/our-expertise/climate/forecasts/enso/current/",
     "note": "IRI data library requires login; official plume figure linked instead"
    },
    "wind850": {
     "source": "synthetic",
-    "latency_ms": 6,
+    "latency_ms": 3,
     "note": "NCEP/NCAR reanalysis via IRI requires login; schematic field"
    },
    "precip": {
     "source": "synthetic",
-    "latency_ms": 2,
+    "latency_ms": 1,
     "note": "NMME via IRI requires login; climatological schematic"
    }
   },
@@ -246689,6 +246689,11 @@
    "previous": 3.4,
    "current": 1.44,
    "delta": -1.96
+  },
+  "oni": {
+   "previous": 2.46,
+   "current": 2.51,
+   "delta": 0.05
   }
  }
 }
