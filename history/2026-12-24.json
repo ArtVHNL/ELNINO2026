@@ -1,6 +1,6 @@
 {
  "schema_version": "3.0.0",
- "generated_at": "2026-12-24T12:58:18Z",
+ "generated_at": "2026-12-24T22:30:16Z",
  "nino34_monthly": [
   {
    "date": "1950-01-01",
@@ -35061,62 +35061,62 @@
  },
  "_pipeline": {
   "version": "3.0.0",
-  "timestamp": "2026-12-24T12:58:18.851220+00:00",
-  "duration_sec": 465.4,
+  "timestamp": "2026-12-24T22:30:16.412138+00:00",
+  "duration_sec": 461.1,
   "status": {
    "cpc_sstoi": {
     "source": "live",
-    "latency_ms": 618,
+    "latency_ms": 490,
     "url": "https://www.cpc.ncep.noaa.gov/data/indices/sstoi.indices"
    },
    "cpc_ersst5": {
     "source": "live",
-    "latency_ms": 617,
+    "latency_ms": 592,
     "url": "https://www.cpc.ncep.noaa.gov/data/indices/ersst5.nino.mth.91-20.ascii"
    },
    "cpc_weekly": {
     "source": "live",
-    "latency_ms": 924,
+    "latency_ms": 667,
     "url": "https://www.cpc.ncep.noaa.gov/data/indices/wksst9120.for"
    },
    "cpc_oni": {
     "source": "live",
-    "latency_ms": 516,
+    "latency_ms": 427,
     "url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt"
    },
    "cpc_soi": {
     "source": "live",
-    "latency_ms": 435,
+    "latency_ms": 524,
     "url": "https://www.cpc.ncep.noaa.gov/data/indices/soi"
    },
    "psl_mei": {
     "source": "live",
-    "latency_ms": 155,
+    "latency_ms": 174,
     "url": "https://psl.noaa.gov/enso/mei/data/meiv2.data"
    },
    "cpc_ensodisc": {
     "source": "live",
-    "latency_ms": 513,
+    "latency_ms": 378,
     "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml"
    },
    "cpc_probabilities": {
     "source": "live",
-    "latency_ms": 519,
+    "latency_ms": 423,
     "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso/roni/probabilities/"
    },
    "nmme_nino34": {
     "source": "live",
-    "latency_ms": 27957,
+    "latency_ms": 24497,
     "url": "https://ftp.cpc.ncep.noaa.gov/NMME/realtime_anom/ENSMEAN/2026120800/"
    },
    "godas": {
     "source": "synthetic",
-    "latency_ms": 372961,
+    "latency_ms": 372762,
     "error": "all GODAS DAP reads failed"
    },
    "olr": {
     "source": "synthetic",
-    "latency_ms": 60149,
+    "latency_ms": 60161,
     "error": "[Errno -70] NetCDF: DAP server error: 'https://psl.noaa.gov/thredds/dodsC/Datasets/cpc_blended_olr-1deg/olr.cbo-1deg.day.anom.nc'"
    },
    "plume": {
