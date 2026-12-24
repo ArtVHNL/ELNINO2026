@@ -1,6 +1,6 @@
 {
  "schema_version": "3.0.0",
- "generated_at": "2026-11-25T16:29:34Z",
+ "generated_at": "2026-12-24T12:58:18Z",
  "nino34_monthly": [
   {
    "date": "1950-01-01",
@@ -9502,6 +9502,10 @@
    {
     "date": "2026-10-01",
     "value": 5.25
+   },
+   {
+    "date": "2026-11-01",
+    "value": 5.68
    }
   ],
   "nino3": [
@@ -11656,6 +11660,10 @@
    {
     "date": "2026-10-01",
     "value": 4.16
+   },
+   {
+    "date": "2026-11-01",
+    "value": 4.41
    }
   ],
   "nino4": [
@@ -13810,6 +13818,10 @@
    {
     "date": "2026-10-01",
     "value": 1.2
+   },
+   {
+    "date": "2026-11-01",
+    "value": 1.36
    }
   ],
   "nino34": [
@@ -15964,26 +15976,14 @@
    {
     "date": "2026-10-01",
     "value": 3.25
+   },
+   {
+    "date": "2026-11-01",
+    "value": 3.2
    }
   ]
  },
  "nino34_weekly": [
-  {
-   "date": "2024-01-17",
-   "value": 1.7
-  },
-  {
-   "date": "2024-01-24",
-   "value": 1.7
-  },
-  {
-   "date": "2024-01-31",
-   "value": 1.8
-  },
-  {
-   "date": "2024-02-07",
-   "value": 1.7
-  },
   {
    "date": "2024-02-14",
    "value": 1.5
@@ -16175,6 +16175,22 @@
   {
    "date": "2026-11-18",
    "value": 3.3
+  },
+  {
+   "date": "2026-11-25",
+   "value": 3.4
+  },
+  {
+   "date": "2026-12-02",
+   "value": 3.5
+  },
+  {
+   "date": "2026-12-09",
+   "value": 3.6
+  },
+  {
+   "date": "2026-12-16",
+   "value": 3.6
   }
  ],
  "oni_monthly": [
@@ -20781,7 +20797,12 @@
   {
    "season": "ASO",
    "year": 2026,
-   "value": 2.46
+   "value": 2.51
+  },
+  {
+   "season": "SON",
+   "year": 2026,
+   "value": 2.73
   }
  ],
  "soi_monthly": [
@@ -24422,6 +24443,10 @@
    "value": -3.3
   },
   {
+   "date": "2026-10-15",
+   "value": -1.7
+  },
+  {
    "date": "1951-01-15",
    "value": 1.5
   },
@@ -28056,6 +28081,10 @@
   {
    "date": "2026-09-15",
    "value": -2.0
+  },
+  {
+   "date": "2026-10-15",
+   "value": -1.1
   }
  ],
  "mei_monthly": [
@@ -30354,6 +30383,10 @@
   {
    "date": "2026-10-01",
    "value": 2.53
+  },
+  {
+   "date": "2026-11-01",
+   "value": 2.63
   }
  ],
  "wwv_monthly": [],
@@ -34582,12 +34615,6 @@
  },
  "enso_probabilities": [
   {
-   "season": "OND",
-   "la_nina": 0.0,
-   "neutral": 0.0,
-   "el_nino": 100.0
-  },
-  {
    "season": "NDJ",
    "la_nina": 0.0,
    "neutral": 0.0,
@@ -34608,20 +34635,25 @@
   {
    "season": "FMA",
    "la_nina": 0.0,
-   "neutral": 2.0,
-   "el_nino": 98.0
+   "neutral": 1.0,
+   "el_nino": 99.0
   },
   {
    "season": "MAM",
    "la_nina": 0.0,
-   "neutral": 20.0,
-   "el_nino": 80.0
+   "neutral": 15.0,
+   "el_nino": 85.0
+  },
+  {
+   "season": "JAS",
+   "la_nina": 51.0,
+   "neutral": 44.0,
+   "el_nino": 5.0
   }
  ],
  "nino34_forecast": {
-  "init": "2026-11-08",
+  "init": "2026-12-08",
   "months": [
-   "2026-10",
    "2026-11",
    "2026-12",
    "2027-01",
@@ -34629,51 +34661,52 @@
    "2027-03",
    "2027-04",
    "2027-05",
-   "2027-06"
+   "2027-06",
+   "2027-07"
   ],
   "ensemble_mean": [
-   3.37,
-   3.48,
-   3.42,
-   3.02,
-   2.4,
-   1.94,
+   3.34,
+   3.3,
+   2.98,
+   2.36,
+   1.92,
    1.63,
-   0.99,
-   0.46
+   0.98,
+   0.41,
+   0.07
   ],
   "mean": [
-   3.37,
-   3.48,
-   3.42,
-   3.02,
-   2.4,
-   1.94,
+   3.34,
+   3.3,
+   2.98,
+   2.36,
+   1.92,
    1.63,
-   0.99,
-   0.46
+   0.98,
+   0.41,
+   0.07
   ],
   "min": [
-   3.13,
-   3.07,
-   2.93,
-   2.35,
-   1.77,
-   1.47,
-   0.99,
-   0.63,
-   -0.1
+   3.11,
+   2.92,
+   2.37,
+   1.56,
+   1.18,
+   1.11,
+   0.74,
+   0.09,
+   -0.23
   ],
   "max": [
    3.85,
-   4.18,
-   3.96,
-   3.51,
-   2.93,
-   2.58,
-   2.09,
-   1.58,
-   0.83
+   4.05,
+   3.71,
+   3.18,
+   2.83,
+   2.32,
+   1.59,
+   0.68,
+   0.35
   ],
   "model_count": 5,
   "source": "NOAA CPC NMME real-time"
@@ -34682,30 +34715,30 @@
   "advisory": "El Ni\u00f1o Advisory",
   "strength": "El Ni\u00f1o Advisory",
   "category": "Very Strong El Ni\u00f1o",
-  "issued": "12 November 2026",
-  "next_discussion": "10 December 2026",
-  "synopsis": "El Ni\u00f1o continues to strengthen, with a strong-to-very strong El Ni\u00f1o likely through January-March 2027 (remaining greater than a 79% chance). Compared to last month, El Ni\u00f1o strengthened as sea surface temperature anomalies exceeded 4.0\u00b0C, extending farther westward across the eastern equatorial Pacific Ocean. The Ni\u00f1o indices increased, reaching +2.5\u00b0C in Ni\u00f1o-3.4, +3.6\u00b0C in Ni\u00f1o-3, and +4.4\u00b0C in Ni\u00f1o-1+2. The equatorial subsurface temperature index (average from 180\u00b0-100\u00b0W) remained significantly above average, associated with a deeper-than-average thermocline and anomalies exceeding +10.0\u00b0C at depth in the eastern Pacific Ocean. Low-level westerly and upper-level easterly wind anomalies extended from the western to the east-central equatorial Pacific. Convection and rainfall remained enhanced from the central to the eastern Pacific, while suppressed conditions persisted over Indonesia. The traditional and equatorial Southern Oscillation indices were consistently negative. Collectively, the coupled ocean-atmosphere system reflected the ongoing evolution of El Ni\u00f1o. The CPC Official ENSO outlook, which synthesizes multiple models from North America and abroad, indicates El Ni\u00f1o will continue to strengthen before beginning to weaken in early 2027. Chances for a historic event exceeding previous El Ni\u00f1os dating back to 1950 (+2.5\u00b0C or more for a 3-month RONI value ) are now ~60% for the October-December and November-January periods, remaining at better than even odds. Even with a very strong El Ni\u00f1o, the chances of experiencing impacts consistent with El Ni\u00f1o are higher, though not guaranteed (see CPC outlooks for probabilities of seasonal anomalies). In summary, El Ni\u00f1o continues to strengthen, with a strong-to-very strong El Ni\u00f1o likely through January-March 2027 (remaining greater than a 79% chance). This discussion is a consolidated effort of the National",
+  "issued": "10 December 2026",
+  "next_discussion": "14 January 2027",
+  "synopsis": "A strong-to-very strong El Ni\u00f1o is likely through January-March 2027 (remaining greater than an 81% chance), before weakening through the Northern Hemisphere spring. During November, El Ni\u00f1o continued to strengthen in the eastern equatorial Pacific Ocean. The easternmost Ni\u00f1o-3 and Ni\u00f1o-1+2 indices increased to +3.6\u00b0C and +5.0\u00b0C, respectively, while the Ni\u00f1o-3.4 index was at +2.3\u00b0C, a slight decrease from the month prior. The equatorial subsurface temperature index (average from 180\u00b0-100\u00b0W) decreased, but remained significantly above average due to a deeper-than-average thermocline in the eastern Pacific Ocean. Low-level westerly and upper-level easterly wind anomalies extended from the central to the eastern equatorial Pacific. Convection and rainfall remained elevated from the central to the eastern Pacific, while suppressed conditions continued over Indonesia. Both the traditional and equatorial Southern Oscillation indices were negative. Collectively, the coupled ocean-atmosphere system reflected the ongoing maturation of El Ni\u00f1o. The CPC Official ENSO outlook, which synthesizes multiple models from North America and abroad, indicates a very strong El Ni\u00f1o will likely peak in the next month or two before beginning to weaken. While the odds in the ENSO strength outlook are nearly unchanged compared to last month, chances of a historic event reaching or exceeding +2.5\u00b0C in RONI have decreased to 1 in 4 in the November-January season. Despite this shift, the current El Ni\u00f1o already rivals the strongest events and is on track to remain historically intense. With a stronger El Ni\u00f1o, the chances of experiencing impacts consistent with El Ni\u00f1o are higher, though not guaranteed (see CPC outlooks ). In summary, a strong-to-very strong El Ni\u00f1o is likely through January-March 2027 (remaining greater than an 81% chance), before weakening through the Northern Hemisphere spring. This discussion is a consolidated effort of the National",
   "indices": {},
   "probabilities": {},
   "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml"
  },
  "current": {
   "nino34": {
-   "date": "2026-11-18",
-   "value": 3.3
+   "date": "2026-12-16",
+   "value": 3.6
   },
   "oni": {
-   "season": "ASO",
+   "season": "SON",
    "year": 2026,
-   "value": 2.46
+   "value": 2.73
   },
   "soi": {
-   "date": "2026-09-15",
-   "value": -2.0
+   "date": "2026-10-15",
+   "value": -1.1
   },
   "mei": {
-   "date": "2026-10-01",
-   "value": 2.53
+   "date": "2026-11-01",
+   "value": 2.63
   },
   "wwv": null
  },
@@ -34999,11 +35032,11 @@
    },
    {
     "start": "2026",
-    "peak": 2.46,
-    "peak_season": "ASO",
+    "peak": 2.73,
+    "peak_season": "SON",
     "peak_year": 2026,
     "start_month": 5,
-    "peak_month": 9,
+    "peak_month": 10,
     "active": true,
     "label": "2026\u20132027 (developing)",
     "category": "Very Strong El Ni\u00f1o"
@@ -35028,78 +35061,78 @@
  },
  "_pipeline": {
   "version": "3.0.0",
-  "timestamp": "2026-11-25T16:29:34.123876+00:00",
-  "duration_sec": 27.5,
+  "timestamp": "2026-12-24T12:58:18.851220+00:00",
+  "duration_sec": 465.4,
   "status": {
    "cpc_sstoi": {
     "source": "live",
-    "latency_ms": 256,
+    "latency_ms": 618,
     "url": "https://www.cpc.ncep.noaa.gov/data/indices/sstoi.indices"
    },
    "cpc_ersst5": {
     "source": "live",
-    "latency_ms": 213,
+    "latency_ms": 617,
     "url": "https://www.cpc.ncep.noaa.gov/data/indices/ersst5.nino.mth.91-20.ascii"
    },
    "cpc_weekly": {
     "source": "live",
-    "latency_ms": 268,
+    "latency_ms": 924,
     "url": "https://www.cpc.ncep.noaa.gov/data/indices/wksst9120.for"
    },
    "cpc_oni": {
     "source": "live",
-    "latency_ms": 140,
+    "latency_ms": 516,
     "url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt"
    },
    "cpc_soi": {
     "source": "live",
-    "latency_ms": 191,
+    "latency_ms": 435,
     "url": "https://www.cpc.ncep.noaa.gov/data/indices/soi"
    },
    "psl_mei": {
     "source": "live",
-    "latency_ms": 204,
+    "latency_ms": 155,
     "url": "https://psl.noaa.gov/enso/mei/data/meiv2.data"
    },
    "cpc_ensodisc": {
     "source": "live",
-    "latency_ms": 93,
+    "latency_ms": 513,
     "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml"
    },
    "cpc_probabilities": {
     "source": "live",
-    "latency_ms": 107,
+    "latency_ms": 519,
     "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso/roni/probabilities/"
    },
    "nmme_nino34": {
     "source": "live",
-    "latency_ms": 4055,
-    "url": "https://ftp.cpc.ncep.noaa.gov/NMME/realtime_anom/ENSMEAN/2026110800/"
+    "latency_ms": 27957,
+    "url": "https://ftp.cpc.ncep.noaa.gov/NMME/realtime_anom/ENSMEAN/2026120800/"
    },
    "godas": {
     "source": "synthetic",
-    "latency_ms": 21855,
+    "latency_ms": 372961,
     "error": "all GODAS DAP reads failed"
    },
    "olr": {
     "source": "synthetic",
-    "latency_ms": 94,
-    "error": "[Errno -77] NetCDF: Access failure: 'https://psl.noaa.gov/thredds/dodsC/Datasets/cpc_blended_olr-1deg/olr.cbo-1deg.day.anom.nc'"
+    "latency_ms": 60149,
+    "error": "[Errno -70] NetCDF: DAP server error: 'https://psl.noaa.gov/thredds/dodsC/Datasets/cpc_blended_olr-1deg/olr.cbo-1deg.day.anom.nc'"
    },
    "plume": {
     "source": "synthetic",
-    "latency_ms": 21,
+    "latency_ms": 7,
     "url": "https://iri.columbia.edu/our-expertise/climate/forecasts/enso/current/",
     "note": "IRI data library requires login; official plume figure linked instead"
    },
    "wind850": {
     "source": "synthetic",
-    "latency_ms": 2,
+    "latency_ms": 4,
     "note": "NCEP/NCAR reanalysis via IRI requires login; schematic field"
    },
    "precip": {
     "source": "synthetic",
-    "latency_ms": 1,
+    "latency_ms": 2,
     "note": "NMME via IRI requires login; climatological schematic"
    }
   },
@@ -35107,9 +35140,9 @@
  },
  "changes_since_previous": {
   "nino34": {
-   "previous": 3.3,
+   "previous": 3.6,
    "current": 1.44,
-   "delta": -1.86
+   "delta": -2.16
   }
  }
 }
