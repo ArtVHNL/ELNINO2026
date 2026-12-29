@@ -1,71 +1,71 @@
 {
  "schema_version": "3.0.0",
- "generated_at": "2026-12-28T15:09:17Z",
+ "generated_at": "2026-12-29T01:30:04Z",
  "health": {
   "cpc_sstoi": {
    "source": "live",
-   "latency_ms": 320,
+   "latency_ms": 435,
    "url": "https://www.cpc.ncep.noaa.gov/data/indices/sstoi.indices"
   },
   "cpc_ersst5": {
    "source": "live",
-   "latency_ms": 274,
+   "latency_ms": 226,
    "url": "https://www.cpc.ncep.noaa.gov/data/indices/ersst5.nino.mth.91-20.ascii"
   },
   "cpc_weekly": {
    "source": "live",
-   "latency_ms": 419,
+   "latency_ms": 440,
    "url": "https://www.cpc.ncep.noaa.gov/data/indices/wksst9120.for"
   },
   "cpc_oni": {
    "source": "live",
-   "latency_ms": 302,
+   "latency_ms": 296,
    "url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt"
   },
   "cpc_soi": {
    "source": "live",
-   "latency_ms": 416,
+   "latency_ms": 207,
    "url": "https://www.cpc.ncep.noaa.gov/data/indices/soi"
   },
   "psl_mei": {
    "source": "live",
-   "latency_ms": 275,
+   "latency_ms": 250,
    "url": "https://psl.noaa.gov/enso/mei/data/meiv2.data"
   },
   "cpc_ensodisc": {
    "source": "live",
-   "latency_ms": 309,
+   "latency_ms": 291,
    "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml"
   },
   "cpc_probabilities": {
    "source": "live",
-   "latency_ms": 256,
+   "latency_ms": 311,
    "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso/roni/probabilities/"
   },
   "nmme_nino34": {
    "source": "live",
-   "latency_ms": 19843,
+   "latency_ms": 7304,
    "url": "https://ftp.cpc.ncep.noaa.gov/NMME/realtime_anom/ENSMEAN/2026120800/"
   },
   "godas": {
    "source": "synthetic",
-   "latency_ms": 373399,
+   "latency_ms": 373245,
    "error": "all GODAS DAP reads failed"
   },
   "olr": {
    "source": "synthetic",
-   "latency_ms": 60270,
+   "latency_ms": 60167,
    "error": "[Errno -70] NetCDF: DAP server error: 'https://psl.noaa.gov/thredds/dodsC/Datasets/cpc_blended_olr-1deg/olr.cbo-1deg.day.anom.nc'"
   },
   "plume": {
    "source": "synthetic",
-   "latency_ms": 7,
+   "latency_ms": 9,
    "url": "https://iri.columbia.edu/our-expertise/climate/forecasts/enso/current/",
    "note": "IRI data library requires login; official plume figure linked instead"
   },
   "wind850": {
    "source": "synthetic",
-   "latency_ms": 2,
+   "latency_ms": 4,
    "note": "NCEP/NCAR reanalysis via IRI requires login; schematic field"
   },
   "precip": {
@@ -83,6 +83,6 @@
  },
  "debug_non_json": null,
  "checksum": {
-  "data.json_size_bytes": 330865
+  "data.json_size_bytes": 330864
  }
 }
